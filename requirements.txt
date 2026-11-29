@@ -1,0 +1,15 @@
+#to make a vertual environment on linux use command: python -m venv .venv
+##to activate the virtual environment use command: source .venv/bin/activate
+
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+xgboost
+joblib
+flask
+uvicorn
+
+# to upload the files to github use command : git init
+#to make git tracking use command: git add .
