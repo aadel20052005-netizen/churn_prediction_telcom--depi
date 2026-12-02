@@ -13,3 +13,4 @@ uvicorn
 
 # to upload the files to github use command : git init
 #to make git tracking use command: git add .
+#to make git craete a commit use command: git commit -m "your message"
